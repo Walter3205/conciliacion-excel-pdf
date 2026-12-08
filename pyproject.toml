@@ -1,0 +1,13 @@
+[project]
+name = "conciliacion-excel-pdf"
+version = "1.0.0"
+description = "Concilia el reporte de ventas con el estado de cuenta del banco y genera un reporte en PDF y Excel."
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.2", "openpyxl>=3.1", "reportlab>=4.0", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+pruebas = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "scripts"]
